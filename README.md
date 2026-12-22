@@ -111,10 +111,10 @@ Push auf `master`, der `docs/` ändert, neu gebaut. Zum Probelesen vor dem
 Merge: auf den Branch `preview` pushen (jederzeit erlaubt, auch mit
 `--force`); das Ergebnis erscheint unter
 <https://magierspieleschmiede.github.io/mage-game/preview/>. Lokal ansehen (braucht git
-und Node ≥ 22):
+und Node ≥ 22.18):
 
 ```sh
-site/build.sh --serve    # http://localhost:8080, baut bei jeder Änderung neu
+site/build.sh --serve    # http://localhost:8080/mage-game/, baut bei jeder Änderung neu
 ```
 
 ## Mitmachen
