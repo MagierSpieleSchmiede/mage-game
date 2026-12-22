@@ -1,7 +1,7 @@
 name: Deploy vault to GitHub Pages
 
-# Builds the Obsidian vault in docs/ with site/build.sh (MathStruct's Quartz,
-# https://github.com/MathStruct/quartz) and publishes it to the gh-pages branch, which GitHub
+# Builds the Obsidian vault in docs/ with site/build.sh (icosahedrite,
+# https://github.com/MathStruct/Icosahedrite) and publishes it to the gh-pages branch, which GitHub
 # Pages serves (Settings → Pages → Deploy from a branch: gh-pages, /). The address is
 # https://magierspieleschmiede.github.io/mage-game/.
 #
@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Build site with Quartz
+      - name: Build the site
         env:
           SITE_BASEURL: ${{ github.ref_name == 'preview' && 'magierspieleschmiede.github.io/mage-game/preview' || '' }}
         run: |

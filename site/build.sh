@@ -1,21 +1,21 @@
 #!/usr/bin/env bash
-# Build the vault in docs/ as a website with MathStruct's Quartz
-# (https://github.com/MathStruct/quartz: Quartz v4 plus a shared preset). Needs git and Node >= 22.
+# Build the vault in docs/ as a website with icosahedrite, the engine of the
+# MathStruct sites (https://github.com/MathStruct/Icosahedrite). Needs git and Node >= 22.18.
 #
 #   site/build.sh            # -> site/public/
-#   site/build.sh --serve    # live preview on http://localhost:8080, rebuilt as you edit
+#   site/build.sh --serve    # live preview on http://localhost:8080/mage-game/, rebuilt as you edit
 #
-# Quartz is cloned into site/.quartz/ (gitignored) and moved to QUARTZ_REF on every build.
-# To hold the site at a version, set QUARTZ_REF to a tag or a commit.
+# The engine is cloned into site/.quartz/ (gitignored) and moved to ICOSAHEDRITE_REF on every build.
+# To hold the site at a version, set ICOSAHEDRITE_REF to a commit.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CONTENT="$HERE/../docs"
-QUARTZ_REF="${QUARTZ_REF:-main}"
+ICOSAHEDRITE_REF="${ICOSAHEDRITE_REF:-main}"
 
-ENGINE="${QUARTZ_DIR:-$HERE/.quartz}"
-if [[ -z "${QUARTZ_DIR:-}" ]]; then
-  [[ -d "$ENGINE/.git" ]] || git clone -q --depth 1 https://github.com/MathStruct/quartz.git "$ENGINE"
-  if git -C "$ENGINE" fetch -q --depth 1 origin "$QUARTZ_REF"; then
+ENGINE="${ICOSAHEDRITE_DIR:-$HERE/.quartz}"
+if [[ -z "${ICOSAHEDRITE_DIR:-}" ]]; then
+  [[ -d "$ENGINE/.git" ]] || git clone -q --depth 1 https://github.com/MathStruct/Icosahedrite.git "$ENGINE"
+  if git -C "$ENGINE" fetch -q --depth 1 origin "$ICOSAHEDRITE_REF"; then
     git -C "$ENGINE" checkout -q -f --detach FETCH_HEAD
   else
     echo ">> offline: building with site/.quartz as it is ($(git -C "$ENGINE" rev-parse --short HEAD))"
