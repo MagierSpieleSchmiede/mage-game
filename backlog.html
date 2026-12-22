@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Backlog — die nächsten Aufgaben der Implementierung</title><meta name="description" content="Die konkreten nächsten Aufgaben, mit Abhängigkeiten."><meta property="og:site_name" content="Mage Game"><meta property="og:title" content="Backlog — die nächsten Aufgaben der Implementierung"><meta property="og:type" content="website"><meta property="og:description" content="Die konkreten nächsten Aufgaben, mit Abhängigkeiten."><meta property="og:url" content="https://magierspieleschmiede.github.io/mage-game/backlog"><meta property="og:image" content="https://magierspieleschmiede.github.io/mage-game/static/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="generator" content="icosahedrite"><link rel="icon" href="/mage-game/static/icon.png"><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/mage-game/index.xml"><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-latin-wght-normal.B-_oQOMI.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-tight-latin-wght-normal.DX-nOvPD.woff2" crossorigin><link rel="stylesheet" href="/mage-game/static/build/callouts.D6OSpqZm.css"><link rel="stylesheet" href="/mage-game/static/build/mermaid.BBzgGyuY.css"><script>
+      // as in src/client/choices.ts, before the first paint
+      document.documentElement.toggleAttribute("reader-mode", !!sessionStorage.reader)
+      if (localStorage.theme) document.documentElement.setAttribute("saved-theme", localStorage.theme)
+    </script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/mage-game/*"},{"not":{"selector_matches":"[href$='.pdf'], [href$='.zip'], [href$='.mp4']"}}]},"eagerness":"moderate"}]}</script><script type="module" src="/mage-game/static/build/Page.astro_astro_type_script_index_0_lang.DlbtsW37.js"></script><link rel="stylesheet" href="/mage-game/static/build/Page.DdX8dTsL.css"></head><body data-slug="backlog"><div class="page"><div class="left sidebar"><div class="page-title"><a class="wordmark integral" href="https://mathstruct.org/" aria-label="MathStruct"></a><a class="site-title" href="/mage-game/">Mage Game</a></div><div class="controls"><button type="button" class="search-button" data-action="search" aria-keyshortcuts="Control+K"><i></i><span>Suche</span></button><button type="button" class="theme" data-action="theme" aria-label="Hell oder dunkel" title="Hell oder dunkel"><i></i></button><button type="button" class="reader" data-action="reader" aria-label="Lesemodus" title="Lesemodus"><i></i></button></div><nav class="explorer" aria-label="Explorer" data-base="/mage-game/"><button type="button" class="menu" popovertarget="explorer" aria-label="Menü"></button><div id="explorer" class="panel" popover><button type="button" class="menu close" popovertarget="explorer" popovertargetaction="hide" aria-label="Schließen"></button><details open><summary class="panel-title">Explorer</summary></details><ul class="scroll-list"><li><details><summary><a href="/mage-game/architecture/">architecture</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/decisions/">decisions</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/gestaltung/">gestaltung</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/milestones/">milestones</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/problems/">problems</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/specifications/">specifications</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/templates/">templates</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/testing/">testing</a></summary><ul></ul></details></li><li><a href="/mage-game/backlog" aria-current="page">Backlog — die nächsten Aufgaben der Implementierung</a></li><li><a href="/mage-game/einstieg-gestalten">Gestalten — mit Blender und ArtCraft am Look des Spiels arbeiten</a></li><li><a href="/mage-game/glossar">Glossar</a></li><li><a href="/mage-game/einstieg-ki-agenten">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</a></li><li><a href="/mage-game/einstieg-windows">Mage Game – Einstieg für Mitwirkende (Windows)</a></li><li><a href="/mage-game/status">Status — Übergabe: was zuletzt erledigt wurde und was als Nächstes kommt</a></li></ul></div><script>
+    {
+      const list = document.currentScript.previousElementSibling.lastElementChild
+      const here = list.querySelector("[aria-current]")
+      if (here) {
+        const top = here.getBoundingClientRect().top - list.getBoundingClientRect().top
+        list.scrollTop = top - list.clientHeight / 3
+      }
+    }
+  </script></nav><script type="module" src="/mage-game/static/build/Explorer.astro_astro_type_script_index_0_lang.DWPQsU1c.js"></script></div><main class="center"><header class="popover-hint"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="/mage-game/">Startseite</a><span aria-current="page">Backlog — die nächsten Aufgaben der Implementierung</span></nav><h1 class="article-title">Backlog — die nächsten Aufgaben der Implementierung</h1><p class="content-meta"><time datetime="2026-11-15">15. Nov. 2026</time>, 5 Min. Lesezeit</p></header><article class="popover-hint"><p>Die konkreten nächsten Aufgaben, mit Abhängigkeiten. Was dahinter steht, erklären die verlinkten Seiten; die große Linie steht in <a href="/mage-game/milestones/roadmap" class="internal alias" data-slug="milestones/roadmap">Roadmap &#x26; Milestones</a>.</p>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>So wird ein Item abgearbeitet (Menschen und Agenten; die einzige Fassung dieses Ablaufs) </p></div></div>
+<div class="callout-content">
+<ol>
+<li><strong>Aufgabe wählen:</strong> das oberste Item mit Status <em>offen</em>, dessen Abhängigkeiten alle erledigt sind. Ein Item ist <em>blockiert</em>, solange eine Entscheidung (ADR) oder ein Problem (P) in seiner Spalte <em>Abhängig von</em> offen ist; baut es auf einer <em>vorgeschlagenen</em> ADR auf (<a href="/mage-game/decisions/entscheidungen" class="internal alias" data-slug="decisions/entscheidungen">Entscheidungen</a>), erst Daniel fragen.</li>
+<li><strong>Tests zuerst</strong> (<a href="/mage-game/decisions/adr-0026-tests-zuerst" class="internal alias" data-slug="decisions/adr-0026-tests-zuerst">ADR-0026</a>): die Tests aus der Spalte <em>Tests</em> schreiben, laufen lassen, fehlschlagen sehen; dann implementieren, bis sie grün sind; dann aufräumen. Tests nie abschwächen, um Code durchzubringen; ist ein Test falsch, begründen und Vault nachziehen. Noch nicht erfüllbare Tests: <code>#[ignore = "B-nnn"]</code>.</li>
+<li><strong>Fertig heißt:</strong> die Gates aus <code>AGENTS.md</code> grün, betroffene Vault-Seiten nachgezogen.</li>
+<li><strong>Dieses Backlog pflegen:</strong> das erledigte Item <strong>entfernen</strong> und mit einem Satz ins Implementation-Log des Milestones schreiben (<code>milestones/mN-implementation-log.md</code>); Items, die sich durch die Arbeit geändert haben, <strong>anpassen</strong>; neu entdeckte Aufgaben <strong>als neue Items</strong> mit Abhängigkeiten und Tests eintragen; Graph unten nachziehen.</li>
+<li><strong>Übergabe schreiben:</strong> <a href="/mage-game/status" class="internal alias" data-slug="status">Status</a> überschreiben: was erledigt wurde, die nächste Aufgabe, welche Seiten sie braucht, Hinweise. Das ist das Letzte jeder Sitzung; die nächste liest zuerst nur diese Seite.</li>
+<li><strong>Nummern</strong> werden nie wiederverwendet. Nächste freie Nummer: <strong>B-030</strong>.</li>
+</ol>
+</div>
+</blockquote>
+<h2 id="milestone-1--walking-skeleton">Milestone 1 — Walking Skeleton<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#milestone-1--walking-skeleton" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Nr.</th>
+<th>Aufgabe</th>
+<th>Abhängig von</th>
+<th>Tests (zuerst schreiben)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B-009</td>
+<td>Einheiten-Kern: Leben, Mana in Tausendsteln, Regeneration, Cooldowns, Bewegung per <code>MoveAndSlide</code> mit effektivem Tempo; für alle Einheiten, nicht nur Magier (<a href="/mage-game/architecture/einheiten" class="internal alias" data-slug="architecture/einheiten">Einheiten</a>) (<a href="/mage-game/architecture/kampf-physik" class="internal alias" data-slug="architecture/kampf-physik">Kampf &#x26; Physik</a>)</td>
+<td>—</td>
+<td>Regeneration vor Ausgaben; Cooldown N = frühestens N Ticks später; Tempo-Modifikator ändert Weg pro Tick</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-011</td>
+<td>Bolt: Blueprint-Registry mit Zielfilter (<a href="/mage-game/decisions/adr-0027-zielfilter-pro-faehigkeit" class="internal alias" data-slug="decisions/adr-0027-zielfilter-pro-faehigkeit">ADR-0027</a>), Projectile, Spread, Damage, Impacts sammeln und sortiert auslösen, <code>DamageApplied</code> (<a href="/mage-game/architecture/zauber-datenmodell" class="internal alias" data-slug="architecture/zauber-datenmodell">Zauber-Datenmodell</a>)</td>
+<td>B-009</td>
+<td>Spec-Test: Dummy verliert Leben, Zaubernder Mana; Cast wirkt im Tick der Eingabe ohne jede Präsentation</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-012</td>
+<td>2-gegen-2 und Zielfilter</td>
+<td>B-011</td>
+<td>Bolt fliegt durch einen Verbündeten und trifft den Gegner dahinter; ein Blueprint mit Filter „alle“ trifft den Verbündeten; Filter „Zaubernder“ trifft nur den Zaubernden</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-013</td>
+<td>Snapshot-Serialisierung und Determinismustest (<a href="/mage-game/testing/determinismustest" class="internal alias" data-slug="testing/determinismustest">Determinismustest</a>)</td>
+<td>B-011</td>
+<td>zwei Läufe, byte-gleich; Test schlägt fehl, wenn eine Reihenfolge an <code>Entity</code> hängt</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-014</td>
+<td>Benchmark-Gerüst mit <code>duel_idle</code> und <code>duel_combat</code> (<a href="/mage-game/testing/benchmarks" class="internal alias" data-slug="testing/benchmarks">Benchmarks</a>)</td>
+<td>B-011</td>
+<td>Benchmarks laufen in CI in Kurzform</td>
+<td>offen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="milestone-2--zauber-matrix">Milestone 2 — Zauber-Matrix<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#milestone-2--zauber-matrix" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Nr.</th>
+<th>Aufgabe</th>
+<th>Abhängig von</th>
+<th>Tests (zuerst schreiben)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B-015</td>
+<td>Set Sichtbarkeit, Grundform: Sichtweite und Sichtlinie, noch ohne Tarnung (<a href="/mage-game/architecture/sichtbarkeit" class="internal alias" data-slug="architecture/sichtbarkeit">Sichtbarkeit</a>)</td>
+<td>B-012</td>
+<td>Gegner hinter Wand nicht sichtbar; eigenes Team immer sichtbar</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-016</td>
+<td>Beobachtung, Grundform: Ich, sichtbare Magier und Zauber (<a href="/mage-game/architecture/beobachtung" class="internal alias" data-slug="architecture/beobachtung">Beobachtung</a>)</td>
+<td>B-015</td>
+<td>keine Entity ohne Team-Bit in der Beobachtung</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-017</td>
+<td>Homing-Bolt mit Zielwahl nach Team und Sichtbarkeit</td>
+<td>B-011, B-015</td>
+<td>nächster sichtbarer Gegner; Zielverlust hinter Wand; Gleichstand nach <code>SimId</code></td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-018</td>
+<td>Slow als Attribut-Modifikator</td>
+<td>B-011</td>
+<td>Tempo sinkt ab dem Folgetick; erneuter Slow setzt Dauer zurück</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-019</td>
+<td>Feuerball: GroundArea, Fuse, Split, Fragmente, AreaDamage</td>
+<td>B-011</td>
+<td>Zielpunkt geklemmt; Fuse in Ticks; Fragmente ab Folgetick; Hindernis schirmt Flächenschaden ab; Flächenschaden trifft auch Verbündete und den Zaubernden (Zielfilter)</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-029</td>
+<td>Kampfzustand: <code>CombatState</code> (außer Kampf, im Kampf, tot), Eintritt im Set Schaden, Austritt nach 300 Ticks im Set Aufräumen; Charakter-Änderung als geprüfter Befehl (<a href="/mage-game/architecture/einheiten" class="internal alias" data-slug="architecture/einheiten">Einheiten</a>)</td>
+<td>B-020, B-028, <a href="/mage-game/decisions/adr-0032-kampfzustand" class="internal alias" data-slug="decisions/adr-0032-kampfzustand">ADR-0032</a></td>
+<td>Schaden setzt beide Seiten in den Kampf; 299 Ticks ohne Handlung noch im Kampf, 300 außer Kampf; Leiste ändern im Kampf abgelehnt, außer Kampf und im Tod angenommen</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-028</td>
+<td>Fähigkeitenleiste: <code>Loadout</code> pro Spieler im Szenario, Prüfung (erlaubt, höchstens <code>MAX_SLOTS</code>, keine doppelt), Casting liest Slot → <code>SpellId</code> aus der Leiste (<a href="/mage-game/architecture/faehigkeiten" class="internal alias" data-slug="architecture/faehigkeiten">Fähigkeiten &#x26; Belegung</a>)</td>
+<td>B-011, <a href="/mage-game/decisions/adr-0030-faehigkeitenleiste-vom-spieler" class="internal alias" data-slug="decisions/adr-0030-faehigkeitenleiste-vom-spieler">ADR-0030</a></td>
+<td>ungültige Leiste wird abgelehnt; zwei Spieler mit vertauschten Leisten zaubern bei gleichem Slot verschiedene Zauber; leerer Slot wirkt nichts</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-020</td>
+<td>Tod und Respawn mit Spawnpunkten je Team</td>
+<td>B-011</td>
+<td>tödlicher Treffer setzt <code>Dead</code> im selben Tick; Respawn nach 180 Ticks am Team-Spawnpunkt</td>
+<td>offen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="milestone-3--arena--präsentation">Milestone 3 — Arena &#x26; Präsentation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#milestone-3--arena--präsentation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Nr.</th>
+<th>Aufgabe</th>
+<th>Abhängig von</th>
+<th>Tests (zuerst schreiben)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B-021</td>
+<td>Client-Grundgerüst: Greybox-Arena, Low-Res-Target, Interpolation, Teamfarben (<a href="/mage-game/architecture/arena-praesentation" class="internal alias" data-slug="architecture/arena-praesentation">Arena &#x26; Präsentation</a>)</td>
+<td>B-016</td>
+<td>Client-App startet ohne Fenster im Test; Visuals erscheinen an Marker-Entities</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-022</td>
+<td>Eingabe über Aktionen (Tastatur/Maus, Controller), Kamera und <code>aim_dir</code>; Crate-Frage (<a href="/mage-game/architecture/eingabegeraete" class="internal alias" data-slug="architecture/eingabegeraete">Eingabegeräte</a>, <a href="/mage-game/problems/p-011-eingabe-crate-und-zielhilfe" class="internal alias" data-slug="problems/p-011-eingabe-crate-und-zielhilfe">P-011</a>)</td>
+<td>B-021</td>
+<td>gleiche Aktion von Tastatur und Controller ergibt gleichen Intent; Umbelegung wirkt</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-023</td>
+<td>Lokalisierung Englisch und Deutsch; Integrationsfrage (<a href="/mage-game/architecture/lokalisierung" class="internal alias" data-slug="architecture/lokalisierung">Lokalisierung</a>, <a href="/mage-game/problems/p-012-fluent-integration" class="internal alias" data-slug="problems/p-012-fluent-integration">P-012</a>)</td>
+<td>B-021</td>
+<td>jeder Schlüssel in jeder Sprache; jeder verwendete Schlüssel definiert</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-024</td>
+<td>HUD aus der Beobachtung</td>
+<td>B-016, B-023</td>
+<td>HUD zeigt nur Beobachtungsdaten; deutscher Text läuft nicht über</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-025</td>
+<td>Animation entkoppelt (prozedural an der Greybox) (<a href="/mage-game/decisions/adr-0021-animation-ist-reine-praesentation" class="internal alias" data-slug="decisions/adr-0021-animation-ist-reine-praesentation">ADR-0021</a>)</td>
+<td>B-021</td>
+<td>Cast wirkt im selben Tick, ob Animation läuft oder nicht; Animation bricht bei neuem Cast ab</td>
+<td>offen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="milestone-4--härtung--messung">Milestone 4 — Härtung &#x26; Messung<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#milestone-4--härtung--messung" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Nr.</th>
+<th>Aufgabe</th>
+<th>Abhängig von</th>
+<th>Tests (zuerst schreiben)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B-026</td>
+<td>Benchmarks vollständig, Bildzeit-Modus im Client, Referenzrechner festlegen (<a href="/mage-game/testing/benchmarks" class="internal alias" data-slug="testing/benchmarks">Benchmarks</a>, <a href="/mage-game/problems/p-008-mindest-hardware-und-leistungsbudget" class="internal alias" data-slug="problems/p-008-mindest-hardware-und-leistungsbudget">P-008</a>)</td>
+<td>B-014, B-021</td>
+<td>alle Szenarien messbar; Budgets eingetragen</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>B-027</td>
+<td>Desktop-Builds für Windows, Linux, macOS in CI (<a href="/mage-game/problems/p-014-mobile-und-web-builds" class="internal alias" data-slug="problems/p-014-mobile-und-web-builds">P-014</a>)</td>
+<td>B-021</td>
+<td>Artefakte für alle drei Systeme</td>
+<td>offen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="später-wird-zu-items-wenn-der-milestone-näher-rückt">Später (wird zu Items, wenn der Milestone näher rückt)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#später-wird-zu-items-wenn-der-milestone-näher-rückt" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Abhängig von</th>
+<th>Seite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M5 Unsichtbarkeit</td>
+<td>M2 (Sichtbarkeit Grundform), M3</td>
+<td><a href="/mage-game/architecture/sichtbarkeit" class="internal alias" data-slug="architecture/sichtbarkeit">Sichtbarkeit</a></td>
+</tr>
+<tr>
+<td>M6 KI &#x26; Reinforcement Learning</td>
+<td>M2 (Beobachtung), M4 (Benchmarks)</td>
+<td><a href="/mage-game/architecture/ki-und-rl" class="internal alias" data-slug="architecture/ki-und-rl">KI &#x26; RL</a></td>
+</tr>
+<tr>
+<td>M7 Netzwerk &#x26; Sicherheit</td>
+<td>M4, M5 (Interest Management braucht volle Sichtbarkeit)</td>
+<td><a href="/mage-game/architecture/netzwerk" class="internal alias" data-slug="architecture/netzwerk">Netzwerk</a>, <a href="/mage-game/architecture/sicherheit" class="internal alias" data-slug="architecture/sicherheit">Sicherheit</a></td>
+</tr>
+<tr>
+<td>M8 Add-ons</td>
+<td>M6 (gleiche Schnittstelle), M7 (Regeln im PvP)</td>
+<td><a href="/mage-game/architecture/add-ons" class="internal alias" data-slug="architecture/add-ons">Add-ons</a></td>
+</tr>
+<tr>
+<td>M9 Mobile &#x26; Web</td>
+<td>M3 (Eingabe über Aktionen), M4</td>
+<td><a href="/mage-game/architecture/plattformen" class="internal alias" data-slug="architecture/plattformen">Plattformen</a></td>
+</tr>
+<tr>
+<td>M10 Reittiere</td>
+<td>M3, M12 (Reittiere sind Kreaturen), B-028, B-029</td>
+<td><a href="/mage-game/architecture/reittiere" class="internal alias" data-slug="architecture/reittiere">Reittiere</a></td>
+</tr>
+<tr>
+<td>M12 Kreaturen</td>
+<td>M6 (KI), <a href="/mage-game/decisions/adr-0031-einheiten-magier-und-kreaturen" class="internal alias" data-slug="decisions/adr-0031-einheiten-magier-und-kreaturen">ADR-0031</a></td>
+<td><a href="/mage-game/architecture/einheiten" class="internal alias" data-slug="architecture/einheiten">Einheiten</a></td>
+</tr>
+<tr>
+<td>M11 Große Welt</td>
+<td>M7 (Server, Interest Management), P-017, P-018, P-021</td>
+<td><a href="/mage-game/architecture/welt" class="internal alias" data-slug="architecture/welt">Welt</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="abhängigkeiten">Abhängigkeiten<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#abhängigkeiten" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" id="d17a8eace" class="mermaid mermaid-flowchart" viewBox="0 0 1886 1126" width="100%" role="img" aria-roledescription="flowchart" data-mermaid-version="13.0.0" style="max-width:1886px;--_ff:var(--mermaid-fontFamily,JetBrains Mono Variable);--_fs:var(--mermaid-fontSize,16px);--_mb:var(--mermaid-mainBkg,var(--_p));--_p:var(--mermaid-primaryColor,#fff4dd);--_nb:var(--mermaid-nodeBorder,var(--_pb));--_pb:var(--mermaid-primaryBorderColor,color-mix(in srgb,var(--_p) 85%,black));--_nt:var(--mermaid-nodeTextColor,color(from color(from var(--_mb) srgb-linear clamp(0,((0.2126*r + 0.7152*g + 0.0722*b) - 0.231668)*1e9,1) 0 0 / 1) srgb calc(0.956863 + -0.756863*r) calc(0.956863 + -0.756863*r) calc(0.956863 + -0.756863*r)));--_sw:var(--mermaid-strokeWidth,1px);--_l:var(--mermaid-lineColor,color(from var(--_bg) srgb calc(1 - r) calc(1 - g) calc(1 - b) / alpha));--_bg:var(--mermaid-background,#f4f4f4);--_ah:var(--mermaid-arrowheadColor,var(--_l))" font-family="var(--_ff)" font-size="var(--_fs)"><g class="edgePaths" fill="none" stroke="var(--_l)" stroke-width="var(--_sw)" stroke-linecap="round"><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B009_B011_0" data-ast="e:B009&gt;B011"><path d="M188,664.32L231,664.32" fill="none"/><path class="marker" d="M238,664.32L230,668.32L230,660.32Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B012_0" data-ast="e:B011&gt;B012"><path d="M418,664.32L431,664.32A5,5 0 0,0 436,659.32L436,180.08A5,5 0 0,1 441,175.08L505.6,175.08" fill="none"/><path class="marker" d="M512.6,175.08L504.6,179.08L504.6,171.08Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B013_0" data-ast="e:B011&gt;B013"><path d="M418,664.32L441,664.32A5,5 0 0,0 446,659.32L446,455.4A5,5 0 0,1 451,450.4L503.2,450.4" fill="none"/><path class="marker" d="M510.2,450.4L502.2,454.4L502.2,446.4Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B014_0" data-ast="e:B011&gt;B014"><path d="M418,664.32L461,664.32A5,5 0 0,0 466,659.32L466,608.2A5,5 0 0,1 471,603.2L505.6,603.2" fill="none"/><path class="marker" d="M512.6,603.2L504.6,607.2L504.6,599.2Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B012_B015_0" data-ast="e:B012&gt;B015"><path d="M692.6,175.08L757.2,175.08" fill="none"/><path class="marker" d="M764.2,175.08L756.2,179.08L756.2,171.08Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B015_B016_0" data-ast="e:B015&gt;B016"><path d="M944.2,163.08L987.2,163.08" fill="none"/><path class="marker" d="M994.2,163.08L986.2,167.08L986.2,159.08Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B015_B017_0" data-ast="e:B015&gt;B017"><path d="M944.2,179.08L964.2,179.08A5,5 0 0,1 969.2,184.08L969.2,500.52A5,5 0 0,0 974.2,505.52L987.2,505.52" fill="none"/><path class="marker" d="M994.2,505.52L986.2,509.52L986.2,501.52Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B017_0" data-ast="e:B011&gt;B017"><path d="M418,664.32L451,664.32A5,5 0 0,0 456,659.32L456,526.52A5,5 0 0,1 461,521.52L987.2,521.52" fill="none"/><path class="marker" d="M994.2,521.52L986.2,525.52L986.2,517.52Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B018_0" data-ast="e:B011&gt;B018"><path d="M418,664.32L461,664.32A5,5 0 0,1 466,669.32L466,720.44A5,5 0 0,0 471,725.44L505.6,725.44" fill="none"/><path class="marker" d="M512.6,725.44L504.6,729.44L504.6,721.44Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B019_0" data-ast="e:B011&gt;B019"><path d="M418,664.32L451,664.32A5,5 0 0,1 456,669.32L456,832.12A5,5 0 0,0 461,837.12L505.6,837.12" fill="none"/><path class="marker" d="M512.6,837.12L504.6,841.12L504.6,833.12Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B020_0" data-ast="e:B011&gt;B020"><path d="M418,664.32L431,664.32A5,5 0 0,1 436,669.32L436,1076.6A5,5 0 0,0 441,1081.6L505.6,1081.6" fill="none"/><path class="marker" d="M512.6,1081.6L504.6,1085.6L504.6,1077.6Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B011_B028_0" data-ast="e:B011&gt;B028"><path d="M418,664.32L441,664.32A5,5 0 0,1 446,669.32L446,954.36A5,5 0 0,0 451,959.36L484,959.36" fill="none"/><path class="marker" d="M491,959.36L483,963.36L483,955.36Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B020_B029_0" data-ast="e:B020&gt;B029"><path d="M692.6,1081.6L734.2,1081.6A5,5 0 0,0 739.2,1076.6L739.2,1029.48A5,5 0 0,1 744.2,1024.48L757.2,1024.48" fill="none"/><path class="marker" d="M764.2,1024.48L756.2,1028.48L756.2,1020.48Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B028_B029_0" data-ast="e:B028&gt;B029"><path d="M714.2,959.36L734.2,959.36A5,5 0 0,1 739.2,964.36L739.2,1003.48A5,5 0 0,0 744.2,1008.48L757.2,1008.48" fill="none"/><path class="marker" d="M764.2,1008.48L756.2,1012.48L756.2,1004.48Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B016_B021_0" data-ast="e:B016&gt;B021"><path d="M1174.2,171.08L1194.2,171.08A5,5 0 0,1 1199.2,176.08L1199.2,309.82A5,5 0 0,0 1204.2,314.82L1217.2,314.82" fill="none"/><path class="marker" d="M1224.2,314.82L1216.2,318.82L1216.2,310.82Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B021_B022_0" data-ast="e:B021&gt;B022"><path d="M1404.2,301.26L1417.2,301.26A5,5 0 0,0 1422.2,296.26L1422.2,84.12A5,5 0 0,1 1427.2,79.12L1460.2,79.12" fill="none"/><path class="marker" d="M1467.2,79.12L1459.2,83.12L1459.2,75.12Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B021_B023_0" data-ast="e:B021&gt;B023"><path d="M1404.2,321.6L1427.2,321.6A5,5 0 0,1 1432.2,326.6L1432.2,461.96A5,5 0 0,0 1437.2,466.96L1460.2,466.96" fill="none"/><path class="marker" d="M1467.2,466.96L1459.2,470.96L1459.2,462.96Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B016_B024_0" data-ast="e:B016&gt;B024"><path d="M1174.2,155.08L1194.2,155.08A5,5 0 0,0 1199.2,150.08L1199.2,13A5,5 0 0,1 1204.2,8L1667.2,8A5,5 0 0,1 1672.2,13L1672.2,157.47A5,5 0 0,0 1677.2,162.47L1690.2,162.47" fill="none"/><path class="marker" d="M1697.2,162.47L1689.2,166.47L1689.2,158.47Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B023_B024_0" data-ast="e:B023&gt;B024"><path d="M1647.2,466.96L1667.2,466.96A5,5 0 0,0 1672.2,461.96L1672.2,183.47A5,5 0 0,1 1677.2,178.47L1690.2,178.47" fill="none"/><path class="marker" d="M1697.2,178.47L1689.2,182.47L1689.2,174.47Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B021_B025_0" data-ast="e:B021&gt;B025"><path d="M1404.2,308.04L1427.2,308.04A5,5 0 0,0 1432.2,303.04L1432.2,206.36A5,5 0 0,1 1437.2,201.36L1460.2,201.36" fill="none"/><path class="marker" d="M1467.2,201.36L1459.2,205.36L1459.2,197.36Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B014_B026_0" data-ast="e:B014&gt;B026"><path d="M692.6,603.2L1460.2,603.2" fill="none"/><path class="marker" d="M1467.2,603.2L1459.2,607.2L1459.2,599.2Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B021_B026_0" data-ast="e:B021&gt;B026"><path d="M1404.2,328.38L1417.2,328.38A5,5 0 0,1 1422.2,333.38L1422.2,582.2A5,5 0 0,0 1427.2,587.2L1460.2,587.2" fill="none"/><path class="marker" d="M1467.2,587.2L1459.2,591.2L1459.2,583.2Z" fill="var(--_ah)" stroke="none"/></g><g class="edge flowchart-link edge-thickness-normal edge-pattern-solid" data-id="L_B021_B027_0" data-ast="e:B021&gt;B027"><path d="M1404.2,314.82L1437.2,314.82A5,5 0 0,1 1442.2,319.82L1442.2,329.16A5,5 0 0,0 1447.2,334.16L1460.2,334.16" fill="none"/><path class="marker" d="M1467.2,334.16L1459.2,338.16L1459.2,330.16Z" fill="var(--_ah)" stroke="none"/></g></g><g class="edgeLabels"/><g class="nodes" fill="var(--_nt)"><g class="node default" data-id="B009" data-ast="n:B009" transform="translate(98,664.32)"><rect x="-90" y="-46.68" width="180" height="93.36" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-15.36">B-009</tspan><tspan x="0" y="5.76">Einheiten-</tspan><tspan x="0" y="26.88">Kern</tspan></text></g><g class="node default" data-id="B011" data-ast="n:B011" transform="translate(328,664.32)"><rect x="-90" y="-25.56" width="180" height="51.12" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text x="0" y="5.76" text-anchor="middle">B-011 Bolt</text></g><g class="node default" data-id="B012" data-ast="n:B012" transform="translate(602.6,175.08)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-012 2-</tspan><tspan x="0" y="16.32">gegen-2</tspan></text></g><g class="node default" data-id="B013" data-ast="n:B013" transform="translate(602.6,450.4)"><rect x="-92.4" y="-36.12" width="184.8" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-013</tspan><tspan x="0" y="16.32">Determinismus</tspan></text></g><g class="node default" data-id="B014" data-ast="n:B014" transform="translate(602.6,603.2)"><rect x="-90" y="-46.68" width="180" height="93.36" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-15.36">B-014</tspan><tspan x="0" y="5.76">Benchmark-</tspan><tspan x="0" y="26.88">Gerüst</tspan></text></g><g class="node default" data-id="B015" data-ast="n:B015" transform="translate(854.2,175.08)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-015</tspan><tspan x="0" y="16.32">Sichtbarkeit</tspan></text></g><g class="node default" data-id="B016" data-ast="n:B016" transform="translate(1084.2,163.08)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-016</tspan><tspan x="0" y="16.32">Beobachtung</tspan></text></g><g class="node default" data-id="B017" data-ast="n:B017" transform="translate(1084.2,509.52)"><rect x="-90" y="-25.56" width="180" height="51.12" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text x="0" y="5.76" text-anchor="middle">B-017 Homing</text></g><g class="node default" data-id="B018" data-ast="n:B018" transform="translate(602.6,725.44)"><rect x="-90" y="-25.56" width="180" height="51.12" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text x="0" y="5.76" text-anchor="middle">B-018 Slow</text></g><g class="node default" data-id="B019" data-ast="n:B019" transform="translate(602.6,837.12)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-019</tspan><tspan x="0" y="16.32">Feuerball</tspan></text></g><g class="node default" data-id="B020" data-ast="n:B020" transform="translate(602.6,1081.6)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-020 Tod</tspan><tspan x="0" y="16.32">und Respawn</tspan></text></g><g class="node default" data-id="B028" data-ast="n:B028" transform="translate(602.6,959.36)"><rect x="-111.6" y="-36.12" width="223.2" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-028</tspan><tspan x="0" y="16.32">Fähigkeitenleiste</tspan></text></g><g class="node default" data-id="B029" data-ast="n:B029" transform="translate(854.2,1016.48)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-029</tspan><tspan x="0" y="16.32">Kampfzustand</tspan></text></g><g class="node default" data-id="B021" data-ast="n:B021" transform="translate(1314.2,314.82)"><rect x="-90" y="-25.56" width="180" height="51.12" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text x="0" y="5.76" text-anchor="middle">B-021 Client</text></g><g class="node default" data-id="B022" data-ast="n:B022" transform="translate(1557.2,79.12)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-022</tspan><tspan x="0" y="16.32">Eingabe</tspan></text></g><g class="node default" data-id="B023" data-ast="n:B023" transform="translate(1557.2,466.96)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-023</tspan><tspan x="0" y="16.32">Sprachen</tspan></text></g><g class="node default" data-id="B024" data-ast="n:B024" transform="translate(1787.2,170.47)"><rect x="-90" y="-25.56" width="180" height="51.12" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text x="0" y="5.76" text-anchor="middle">B-024 HUD</text></g><g class="node default" data-id="B025" data-ast="n:B025" transform="translate(1557.2,201.36)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-025</tspan><tspan x="0" y="16.32">Animation</tspan></text></g><g class="node default" data-id="B026" data-ast="n:B026" transform="translate(1557.2,591.2)"><rect x="-90" y="-36.12" width="180" height="72.24" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.8">B-026</tspan><tspan x="0" y="16.32">Benchmarks</tspan></text></g><g class="node default" data-id="B027" data-ast="n:B027" transform="translate(1557.2,334.16)"><rect x="-90" y="-46.68" width="180" height="93.36" fill="var(--_mb)" stroke="var(--_nb)" stroke-width="var(--_sw)"/><text text-anchor="middle" xml:space="preserve"><tspan x="0" y="-15.36">B-027</tspan><tspan x="0" y="5.76">Desktop-</tspan><tspan x="0" y="26.88">Builds</tspan></text></g></g></svg></figure></article><hr><div class="giscus" data-repo="MagierSpieleSchmiede/mage-game" data-repo-id="R_kgDOVuV_fw" data-category="Announcements" data-category-id="DIC_kwDOVuV_f84DLInO" data-lang="de" data-themes="https://magierspieleschmiede.github.io/mage-game/static/giscus/"></div><script type="module" src="/mage-game/static/build/Comments.astro_astro_type_script_index_0_lang.B4eKBU_q.js"></script></main><div class="right sidebar"><div class="graph panel"><details><summary class="panel-title">Graphansicht</summary></details><script>
+    if (localStorage.graph) document.currentScript.previousElementSibling.open = true
+  </script><div class="graph-view"><button type="button" data-action="graph" aria-label="Graph der ganzen Website" title="Graph der ganzen Website"></button></div></div><nav class="toc panel" aria-label="Inhaltsverzeichnis"><details open><summary class="panel-title">Inhaltsverzeichnis</summary></details><ul class="scroll-list"><li><a href="#milestone-1--walking-skeleton">Milestone 1 — Walking Skeleton</a></li><li><a href="#milestone-2--zauber-matrix">Milestone 2 — Zauber-Matrix</a></li><li><a href="#milestone-3--arena--präsentation">Milestone 3 — Arena &amp; Präsentation</a></li><li><a href="#milestone-4--härtung--messung">Milestone 4 — Härtung &amp; Messung</a></li><li><a href="#später-wird-zu-items-wenn-der-milestone-näher-rückt">Später (wird zu Items, wenn der Milestone näher rückt)</a></li><li><a href="#abhängigkeiten">Abhängigkeiten</a></li></ul></nav><nav class="backlinks panel" aria-labelledby="backlinks"><h2 class="panel-title" id="backlinks">Backlinks</h2><ul class="scroll-list"><li><a href="/mage-game/decisions/adr-0026-tests-zuerst">ADR-0026 — Tests zuerst: jede Funktion beginnt mit einem fehlschlagenden Test</a></li><li><a href="/mage-game/einstieg-ki-agenten">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</a></li><li><a href="/mage-game/templates/konventionen">Konventionen — wie dieser Vault geschrieben wird</a></li><li><a href="/mage-game/">Mage Game</a></li><li><a href="/mage-game/milestones/roadmap">Roadmap &amp; Milestones — vom Walking Skeleton bis Mobile</a></li><li><a href="/mage-game/specifications/spec-001-prototype">Spec 001 — Mage Game: fundamentaler Prototyp (revidiert)</a></li><li><a href="/mage-game/status">Status — Übergabe: was zuletzt erledigt wurde und was als Nächstes kommt</a></li><li><a href="/mage-game/testing/teststrategie">Teststrategie — Tests zuerst, auf sieben Ebenen</a></li></ul></nav></div><footer><p>Erstellt mit <a href="https://github.com/MathStruct/Icosahedrite">icosahedrite</a> © 2026</p><ul><li><a href="https://github.com/MagierSpieleSchmiede/mage-game">GitHub</a></li></ul></footer></div><template id="enlarge-button"><button type="button" class="enlarge" aria-label="Diagramm vergrößern" title="Diagramm vergrößern"></button></template><dialog class="modal diagram-window"><div class="diagram"></div><button type="button" data-zoom="0.8" aria-label="Kleiner">−</button><button type="button" data-zoom="1.25" aria-label="Größer">+</button><button type="button" class="close" aria-label="Schließen"></button></dialog><script type="module" src="/mage-game/static/build/Diagrams.astro_astro_type_script_index_0_lang.DTo4YGOg.js"></script></body></html>

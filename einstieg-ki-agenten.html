@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</title><meta name="description" content="Ein Code-Agent ist ein KI-Assistent, der im Projektordner arbeitet: Er liest Dateien, schlägt Änderungen vor, schreibt Code und Vault-Seiten und führt Befehle wie cargo test aus."><meta property="og:site_name" content="Mage Game"><meta property="og:title" content="KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten"><meta property="og:type" content="website"><meta property="og:description" content="Ein Code-Agent ist ein KI-Assistent, der im Projektordner arbeitet: Er liest Dateien, schlägt Änderungen vor, schreibt Code und Vault-Seiten und führt Befehle wie cargo test aus."><meta property="og:url" content="https://magierspieleschmiede.github.io/mage-game/einstieg-ki-agenten"><meta property="og:image" content="https://magierspieleschmiede.github.io/mage-game/static/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="generator" content="icosahedrite"><link rel="icon" href="/mage-game/static/icon.png"><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/mage-game/index.xml"><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-latin-wght-normal.B-_oQOMI.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-tight-latin-wght-normal.DX-nOvPD.woff2" crossorigin><link rel="stylesheet" href="/mage-game/static/build/code.wJXOjbV-.css"><script>
+      // as in src/client/choices.ts, before the first paint
+      document.documentElement.toggleAttribute("reader-mode", !!sessionStorage.reader)
+      if (localStorage.theme) document.documentElement.setAttribute("saved-theme", localStorage.theme)
+    </script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/mage-game/*"},{"not":{"selector_matches":"[href$='.pdf'], [href$='.zip'], [href$='.mp4']"}}]},"eagerness":"moderate"}]}</script><script type="module" src="/mage-game/static/build/Page.astro_astro_type_script_index_0_lang.DlbtsW37.js"></script><link rel="stylesheet" href="/mage-game/static/build/Page.DdX8dTsL.css"></head><body data-slug="einstieg-ki-agenten"><div class="page"><div class="left sidebar"><div class="page-title"><a class="wordmark integral" href="https://mathstruct.org/" aria-label="MathStruct"></a><a class="site-title" href="/mage-game/">Mage Game</a></div><div class="controls"><button type="button" class="search-button" data-action="search" aria-keyshortcuts="Control+K"><i></i><span>Suche</span></button><button type="button" class="theme" data-action="theme" aria-label="Hell oder dunkel" title="Hell oder dunkel"><i></i></button><button type="button" class="reader" data-action="reader" aria-label="Lesemodus" title="Lesemodus"><i></i></button></div><nav class="explorer" aria-label="Explorer" data-base="/mage-game/"><button type="button" class="menu" popovertarget="explorer" aria-label="Menü"></button><div id="explorer" class="panel" popover><button type="button" class="menu close" popovertarget="explorer" popovertargetaction="hide" aria-label="Schließen"></button><details open><summary class="panel-title">Explorer</summary></details><ul class="scroll-list"><li><details><summary><a href="/mage-game/architecture/">architecture</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/decisions/">decisions</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/gestaltung/">gestaltung</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/milestones/">milestones</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/problems/">problems</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/specifications/">specifications</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/templates/">templates</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/testing/">testing</a></summary><ul></ul></details></li><li><a href="/mage-game/backlog">Backlog — die nächsten Aufgaben der Implementierung</a></li><li><a href="/mage-game/einstieg-gestalten">Gestalten — mit Blender und ArtCraft am Look des Spiels arbeiten</a></li><li><a href="/mage-game/glossar">Glossar</a></li><li><a href="/mage-game/einstieg-ki-agenten" aria-current="page">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</a></li><li><a href="/mage-game/einstieg-windows">Mage Game – Einstieg für Mitwirkende (Windows)</a></li><li><a href="/mage-game/status">Status — Übergabe: was zuletzt erledigt wurde und was als Nächstes kommt</a></li></ul></div><script>
+    {
+      const list = document.currentScript.previousElementSibling.lastElementChild
+      const here = list.querySelector("[aria-current]")
+      if (here) {
+        const top = here.getBoundingClientRect().top - list.getBoundingClientRect().top
+        list.scrollTop = top - list.clientHeight / 3
+      }
+    }
+  </script></nav><script type="module" src="/mage-game/static/build/Explorer.astro_astro_type_script_index_0_lang.DWPQsU1c.js"></script></div><main class="center"><header class="popover-hint"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="/mage-game/">Startseite</a><span aria-current="page">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</span></nav><h1 class="article-title">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</h1><p class="content-meta"><time datetime="2026-11-14">14. Nov. 2026</time>, 4 Min. Lesezeit</p></header><article class="popover-hint"><p>Ein Code-Agent ist ein KI-Assistent, der im Projektordner arbeitet: Er liest Dateien, schlägt Änderungen vor, schreibt Code und Vault-Seiten und führt Befehle wie <code>cargo test</code> aus. Bei uns sind zwei verbreitet: <strong>Claude Code</strong> (Anthropic) und <strong>Codex</strong> (OpenAI). Welchen du nimmst, hängt davon ab, welches Abo du hast. Beide halten sich an dieselben Projektregeln, weil beide die Datei <code>AGENTS.md</code> im Repo lesen.</p>
+<p>Voraussetzung: Die Einrichtung aus <a href="/mage-game/einstieg-windows" class="internal alias" data-slug="einstieg-windows">Einstieg für Mitwirkende (Windows)</a> ist erledigt, das Repo liegt z. B. unter <code>C:\dev\mage-game</code>.</p>
+<h2 id="1-welcher-agent">1. Welcher Agent?<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-welcher-agent" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th></th>
+<th>Claude Code</th>
+<th>Codex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Anthropic</td>
+<td>OpenAI</td>
+</tr>
+<tr>
+<td>Abo</td>
+<td>Claude Pro, Max, Team oder Enterprise (der kostenlose Plan reicht nicht)</td>
+<td>ChatGPT-Abo mit Codex-Zugang (aktuelle Pläne auf der Codex-Seite prüfen)</td>
+</tr>
+<tr>
+<td>Oberflächen</td>
+<td>Terminal, Desktop-App, VS-Code-Erweiterung</td>
+<td>Terminal, Desktop-App, VS-Code-Erweiterung</td>
+</tr>
+<tr>
+<td>Projektregeln</td>
+<td><code>CLAUDE.md</code> → verweist auf <code>AGENTS.md</code></td>
+<td><code>AGENTS.md</code> direkt</td>
+</tr>
+</tbody>
+</table></div>
+<p>Wer schon ein Abo hat, nimmt den passenden Agenten. Für Einsteiger ist die <strong>Desktop-App</strong> oder die <strong>VS-Code-Erweiterung</strong> am angenehmsten; das Terminal kann man später lernen.</p>
+<h2 id="2-installieren">2. Installieren<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-installieren" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="claude-code">Claude Code<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#claude-code" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>PowerShell öffnen und <strong>eine</strong> der beiden Varianten ausführen:</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="powershell" data-theme="github-light github-dark"><code data-language="powershell" data-theme="github-light github-dark" style="display: grid;"><span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">irm https:</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">//</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">claude.ai</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">/</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">install.ps1 </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">|</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> iex     </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D"># aktualisiert sich selbst</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">winget install Anthropic.ClaudeCode         </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D"># alternativ; Updates mit winget upgrade</span></span></code></pre></figure>
+<p>PowerShell neu öffnen, prüfen mit <code>claude --version</code>. Git für Windows (aus der Grundeinrichtung) sollte installiert sein, dann kann Claude Code die Git-Bash nutzen. Wer lieber klickt: die Desktop-App von <a href="https://claude.com/download" class="external">https://claude.com/download<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>. Anleitung: <a href="https://code.claude.com/docs/en/setup" class="external">https://code.claude.com/docs/en/setup<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>.</p>
+<h3 id="codex">Codex<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#codex" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Die Desktop-App für Windows und den aktuellen Installationsbefehl für die Kommandozeile gibt es auf <a href="https://developers.openai.com/codex" class="external">https://developers.openai.com/codex<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>. Ein üblicher Weg für die Kommandozeile ist npm (braucht Node.js 22 oder neuer):</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="powershell" data-theme="github-light github-dark"><code data-language="powershell" data-theme="github-light github-dark" style="display: grid;"><span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">npm install </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">-</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">g @openai</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">/</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">codex</span></span></code></pre></figure>
+<p>Prüfen mit <code>codex --version</code>. Achtung: Das Paket heißt <code>@openai/codex</code>, nicht <code>codex</code>.</p>
+<h2 id="3-erste-sitzung">3. Erste Sitzung<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-erste-sitzung" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>Im Projektordner ein Terminal öffnen (GitHub Desktop → <em>Repository → Open in Command Prompt</em>) und <code>claude</code> bzw. <code>codex</code> starten. In der Desktop-App stattdessen den Ordner <code>C:\dev\mage-game</code> öffnen.</li>
+<li>Beim ersten Start im Browser anmelden.</li>
+<li>Zum Kennenlernen etwas fragen, das nichts verändert:</li>
+</ol>
+<blockquote>
+<p>Lies AGENTS.md und docs/status.md und erkläre mir in fünf Sätzen, wo das Projekt steht und was als Nächstes dran ist.</p>
+</blockquote>
+<p>Der Agent fragt nach, bevor er Dateien ändert oder Befehle ausführt. <strong>Lies, was er vorhat, bevor du zustimmst.</strong></p>
+<h2 id="4-so-arbeiten-wir-mit-agenten">4. So arbeiten wir mit Agenten<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-so-arbeiten-wir-mit-agenten" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Du bist verantwortlich, nicht der Agent.</strong> Alles, was du committest, hast du gelesen. Ein Agent kann sich irren, auch wenn er sehr sicher klingt.</li>
+<li><strong>Aufgaben kommen aus dem <a href="/mage-game/backlog" class="internal alias" data-slug="backlog">Backlog</a>.</strong> Der Agent nimmt das oberste offene Item, dessen Abhängigkeiten erledigt sind, schreibt <strong>zuerst die Tests</strong> und pflegt danach das Backlog (erledigtes Item entfernen, neue Aufgaben eintragen). Der Ablauf steht oben im Backlog; <code>AGENTS.md</code> verweist dorthin.</li>
+<li><strong>Erst planen lassen, dann bauen.</strong> Bitte den Agenten zuerst um einen Plan („noch nichts ändern“), prüfe ihn, dann gib ihn frei.</li>
+<li><strong>Übergabe statt Vault lesen.</strong> Jede Sitzung beginnt mit <a href="/mage-game/status" class="internal alias" data-slug="status">Status</a> und liest nur die Seiten, die dort stehen; am Ende überschreibt der Agent die Seite mit dem, was er erledigt hat, und der nächsten Aufgabe. Das spart Tokens und damit Geld und Zeit. Prüf am Ende, ob er es getan hat.</li>
+<li><strong>Klein halten.</strong> Eine Aufgabe pro Sitzung: eine Vault-Seite, ein Modul, ein Test. Große Aufträge („bau das Spiel“) gehen schief.</li>
+<li><strong>Prüfen lassen.</strong> Vor jedem Code-Commit muss der Agent die Gates aus <code>AGENTS.md</code> laufen lassen (<code>cargo fmt --check</code>, <code>cargo clippy</code>, <code>cargo test</code>), und du schaust dir das Ergebnis an.</li>
+<li><strong>Entscheidungen gehören in den Vault.</strong> Schlägt der Agent eine neue Lösung vor, lass ihn eine ADR nach der <a href="/mage-game/templates/adr-nnnn" class="internal alias" data-slug="templates/adr-nnnn">ADR-Vorlage</a> schreiben, statt sie still einzubauen. Offene Fragen kommen ins <a href="/mage-game/problems/problem-log" class="internal alias" data-slug="problems/problem-log">Problem-Log</a>.</li>
+<li><strong>Keine Geheimnisse.</strong> Keine Passwörter, Tokens oder privaten Daten in den Chat oder in Dateien geben.</li>
+<li><strong>Speicherplatz im Blick.</strong> Agenten kompilieren oft. Der Ordner <code>target</code> kann dabei auf viele Gigabyte wachsen; wie man ihn aufräumt, steht in <code>AGENTS.md</code> und in der Fehlertabelle von <a href="/mage-game/einstieg-windows" class="internal alias" data-slug="einstieg-windows">Einstieg für Mitwirkende</a>.</li>
+</ul>
+<p>Gute Aufträge sind konkret und nennen die Quelle:</p>
+<blockquote>
+<p>Lies docs/architecture/intent-steuerung.md. Schreib Unit-Tests für das Flanken-Protokoll, wie in docs/testing/teststrategie.md beschrieben. Noch keinen anderen Code ändern.</p>
+</blockquote>
+<blockquote>
+<p>Ich möchte einen Eiszauber vorschlagen, der Gegner verlangsamt. Prüfe gegen docs/architecture/zauber-datenmodell.md, ob er sich aus vorhandenen Bausteinen bauen lässt, und schreib den Vorschlag als neue Seite. Noch nicht committen.</p>
+</blockquote>
+<h2 id="5-wenn-etwas-schiefgeht">5. Wenn etwas schiefgeht<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-wenn-etwas-schiefgeht" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Lösung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>claude</code> oder <code>codex</code> unbekannt</td>
+<td>PowerShell neu öffnen; Installation prüfen.</td>
+</tr>
+<tr>
+<td>Agent hat Unsinn geändert</td>
+<td>In GitHub Desktop die Datei rechtsklicken → <em>Discard changes</em>. Nichts ist verloren, solange nicht committet ist.</td>
+</tr>
+<tr>
+<td>Agent will etwas tun, das du nicht verstehst</td>
+<td>Ablehnen und nachfragen: „Erklär mir, was dieser Befehl macht.“</td>
+</tr>
+<tr>
+<td>Festplatte läuft voll</td>
+<td>Ordner <code>target</code> aufräumen, siehe Fehlertabelle in <a href="/mage-game/einstieg-windows" class="internal alias" data-slug="einstieg-windows">Einstieg für Mitwirkende</a>.</td>
+</tr>
+</tbody>
+</table></div></article><hr><div class="giscus" data-repo="MagierSpieleSchmiede/mage-game" data-repo-id="R_kgDOVuV_fw" data-category="Announcements" data-category-id="DIC_kwDOVuV_f84DLInO" data-lang="de" data-themes="https://magierspieleschmiede.github.io/mage-game/static/giscus/"></div><script type="module" src="/mage-game/static/build/Comments.astro_astro_type_script_index_0_lang.B4eKBU_q.js"></script></main><div class="right sidebar"><div class="graph panel"><details><summary class="panel-title">Graphansicht</summary></details><script>
+    if (localStorage.graph) document.currentScript.previousElementSibling.open = true
+  </script><div class="graph-view"><button type="button" data-action="graph" aria-label="Graph der ganzen Website" title="Graph der ganzen Website"></button></div></div><nav class="toc panel" aria-label="Inhaltsverzeichnis"><details open><summary class="panel-title">Inhaltsverzeichnis</summary></details><ul class="scroll-list"><li><a href="#1-welcher-agent">1. Welcher Agent?</a></li><li><a href="#2-installieren">2. Installieren</a></li><li style="padding-left:1rem"><a href="#claude-code">Claude Code</a></li><li style="padding-left:1rem"><a href="#codex">Codex</a></li><li><a href="#3-erste-sitzung">3. Erste Sitzung</a></li><li><a href="#4-so-arbeiten-wir-mit-agenten">4. So arbeiten wir mit Agenten</a></li><li><a href="#5-wenn-etwas-schiefgeht">5. Wenn etwas schiefgeht</a></li></ul></nav><nav class="backlinks panel" aria-labelledby="backlinks"><h2 class="panel-title" id="backlinks">Backlinks</h2><ul class="scroll-list"><li><a href="/mage-game/">Mage Game</a></li><li><a href="/mage-game/einstieg-windows">Mage Game – Einstieg für Mitwirkende (Windows)</a></li></ul></nav></div><footer><p>Erstellt mit <a href="https://github.com/MathStruct/Icosahedrite">icosahedrite</a> © 2026</p><ul><li><a href="https://github.com/MagierSpieleSchmiede/mage-game">GitHub</a></li></ul></footer></div><template id="copy-button"><button type="button" class="copy" aria-label="Code kopieren" title="Code kopieren"></button></template><script type="module" src="/mage-game/static/build/CopyButtons.astro_astro_type_script_index_0_lang.BE2DIq2_.js"></script></body></html>

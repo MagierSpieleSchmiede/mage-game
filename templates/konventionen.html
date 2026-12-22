@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Konventionen — wie dieser Vault geschrieben wird</title><meta name="description" content="Seitenaufbau Jede Seite: Titel nach dem Muster „Thema — der Punkt in einem Halbsatz“. Erst was gilt, dann warum, dann was fehlt."><meta property="og:site_name" content="Mage Game"><meta property="og:title" content="Konventionen — wie dieser Vault geschrieben wird"><meta property="og:type" content="website"><meta property="og:description" content="Seitenaufbau Jede Seite: Titel nach dem Muster „Thema — der Punkt in einem Halbsatz“. Erst was gilt, dann warum, dann was fehlt."><meta property="og:url" content="https://magierspieleschmiede.github.io/mage-game/templates/konventionen"><meta property="og:image" content="https://magierspieleschmiede.github.io/mage-game/static/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="generator" content="icosahedrite"><link rel="icon" href="/mage-game/static/icon.png"><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/mage-game/index.xml"><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-latin-wght-normal.B-_oQOMI.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/mage-game/static/build/inter-tight-latin-wght-normal.DX-nOvPD.woff2" crossorigin><script>
+      // as in src/client/choices.ts, before the first paint
+      document.documentElement.toggleAttribute("reader-mode", !!sessionStorage.reader)
+      if (localStorage.theme) document.documentElement.setAttribute("saved-theme", localStorage.theme)
+    </script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/mage-game/*"},{"not":{"selector_matches":"[href$='.pdf'], [href$='.zip'], [href$='.mp4']"}}]},"eagerness":"moderate"}]}</script><script type="module" src="/mage-game/static/build/Page.astro_astro_type_script_index_0_lang.DlbtsW37.js"></script><link rel="stylesheet" href="/mage-game/static/build/Page.DdX8dTsL.css"></head><body data-slug="templates/konventionen"><div class="page"><div class="left sidebar"><div class="page-title"><a class="wordmark integral" href="https://mathstruct.org/" aria-label="MathStruct"></a><a class="site-title" href="/mage-game/">Mage Game</a></div><div class="controls"><button type="button" class="search-button" data-action="search" aria-keyshortcuts="Control+K"><i></i><span>Suche</span></button><button type="button" class="theme" data-action="theme" aria-label="Hell oder dunkel" title="Hell oder dunkel"><i></i></button><button type="button" class="reader" data-action="reader" aria-label="Lesemodus" title="Lesemodus"><i></i></button></div><nav class="explorer" aria-label="Explorer" data-base="/mage-game/"><button type="button" class="menu" popovertarget="explorer" aria-label="Menü"></button><div id="explorer" class="panel" popover><button type="button" class="menu close" popovertarget="explorer" popovertargetaction="hide" aria-label="Schließen"></button><details open><summary class="panel-title">Explorer</summary></details><ul class="scroll-list"><li><details><summary><a href="/mage-game/architecture/">architecture</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/decisions/">decisions</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/gestaltung/">gestaltung</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/milestones/">milestones</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/problems/">problems</a></summary><ul></ul></details></li><li><details><summary><a href="/mage-game/specifications/">specifications</a></summary><ul></ul></details></li><li><details open><summary><a href="/mage-game/templates/">templates</a></summary><ul><li><a href="/mage-game/templates/adr-nnnn">ADR-Vorlage</a></li><li><a href="/mage-game/templates/konventionen" aria-current="page">Konventionen — wie dieser Vault geschrieben wird</a></li><li><a href="/mage-game/templates/p-nnn">P-Vorlage</a></li></ul></details></li><li><details><summary><a href="/mage-game/testing/">testing</a></summary><ul></ul></details></li><li><a href="/mage-game/backlog">Backlog — die nächsten Aufgaben der Implementierung</a></li><li><a href="/mage-game/einstieg-gestalten">Gestalten — mit Blender und ArtCraft am Look des Spiels arbeiten</a></li><li><a href="/mage-game/glossar">Glossar</a></li><li><a href="/mage-game/einstieg-ki-agenten">KI-Agenten — mit Claude Code oder Codex am Projekt arbeiten</a></li><li><a href="/mage-game/einstieg-windows">Mage Game – Einstieg für Mitwirkende (Windows)</a></li><li><a href="/mage-game/status">Status — Übergabe: was zuletzt erledigt wurde und was als Nächstes kommt</a></li></ul></div><script>
+    {
+      const list = document.currentScript.previousElementSibling.lastElementChild
+      const here = list.querySelector("[aria-current]")
+      if (here) {
+        const top = here.getBoundingClientRect().top - list.getBoundingClientRect().top
+        list.scrollTop = top - list.clientHeight / 3
+      }
+    }
+  </script></nav><script type="module" src="/mage-game/static/build/Explorer.astro_astro_type_script_index_0_lang.DWPQsU1c.js"></script></div><main class="center"><header class="popover-hint"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="/mage-game/">Startseite</a><a href="/mage-game/templates/">templates</a><span aria-current="page">Konventionen — wie dieser Vault geschrieben wird</span></nav><h1 class="article-title">Konventionen — wie dieser Vault geschrieben wird</h1><p class="content-meta"><time datetime="2026-11-14">14. Nov. 2026</time>, 2 Min. Lesezeit</p></header><article class="popover-hint"><h2 id="seitenaufbau">Seitenaufbau<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#seitenaufbau" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Jede Seite: Titel nach dem Muster „Thema — der Punkt in einem Halbsatz“. Erst was gilt, dann warum, dann was fehlt. Keine Seite ohne Aussage über offene Fragen; zu jeder offenen Frage gehört ein Eintrag im <a href="/mage-game/problems/problem-log" class="internal alias" data-slug="problems/problem-log">Problem-Log</a>. Entscheidungen bekommen nie Prosa, sondern eine ADR.</p>
+<p>Jede Seite beginnt mit Front Matter (<code>title:</code> in Anführungszeichen) und derselben Überschrift als <code># Titel</code>. Verweise sind Obsidian-Links (<code>[[dateiname|Anzeigetext]]</code>).</p>
+<h2 id="entscheidungen-und-probleme">Entscheidungen und Probleme<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#entscheidungen-und-probleme" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>ADR:</strong> eine Seite <code>decisions/adr-nnnn-&#x3C;slug>.md</code> nach der <a href="/mage-game/templates/adr-nnnn" class="internal alias" data-slug="templates/adr-nnnn">ADR-Vorlage</a>. Eine angenommene ADR wird nicht still geändert; wer sie kippen will, schreibt eine neue ADR, die sie ersetzt. Jede ADR hat einen <strong>Status</strong>: <em>vorgeschlagen</em> (wartet auf Daniels Freigabe), <em>angenommen</em>, oder <em>ersetzt durch ADR-nnnn</em>. Der Stand steht in der ADR und in <a href="/mage-game/decisions/entscheidungen" class="internal alias" data-slug="decisions/entscheidungen">Entscheidungen</a>, sonst nirgends; andere Seiten verlinken die ADR nur.</li>
+<li><strong>Problem:</strong> eine Seite <code>problems/p-nnn-&#x3C;slug>.md</code> nach der <a href="/mage-game/templates/p-nnn" class="internal alias" data-slug="templates/p-nnn">P-Vorlage</a> und eine Zeile im <a href="/mage-game/problems/problem-log" class="internal alias" data-slug="problems/problem-log">Problem-Log</a>.</li>
+<li><strong>Backlog-Item:</strong> eine Zeile im <a href="/mage-game/backlog" class="internal alias" data-slug="backlog">Backlog</a> (<code>B-nnn</code>) mit Abhängigkeiten und den zuerst zu schreibenden Tests; erledigte Items werden entfernt und ins Implementation-Log übernommen.</li>
+<li><strong>Implementation-Log:</strong> pro Milestone eine Seite <code>milestones/mN-implementation-log.md</code> („Milestone N — Implementation Log“), sobald gebaut wird: was gebaut wurde, was anders kam als geplant, welche ADRs und P-Einträge dabei entstanden.</li>
+</ul>
+<h2 id="eine-quelle-pro-tatsache">Eine Quelle pro Tatsache<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#eine-quelle-pro-tatsache" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Jede Tatsache steht an genau einer Stelle; alle anderen Seiten verlinken dorthin, statt sie abzuschreiben.</p>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Tatsache</th>
+<th>steht nur in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Übergabe: zuletzt erledigt, nächste Aufgabe, was sie zu lesen braucht</td>
+<td><a href="/mage-game/status" class="internal alias" data-slug="status">Status</a></td>
+</tr>
+<tr>
+<td>Stand jeder ADR, nächste freie ADR-Nummer</td>
+<td><a href="/mage-game/decisions/entscheidungen" class="internal alias" data-slug="decisions/entscheidungen">Entscheidungen</a></td>
+</tr>
+<tr>
+<td>Offene Fragen, nächste freie P-Nummer</td>
+<td><a href="/mage-game/problems/problem-log" class="internal alias" data-slug="problems/problem-log">Problem-Log</a></td>
+</tr>
+<tr>
+<td>Nächste Aufgaben, Arbeitsablauf pro Item, nächste freie B-Nummer</td>
+<td><a href="/mage-game/backlog" class="internal alias" data-slug="backlog">Backlog</a></td>
+</tr>
+<tr>
+<td>Milestones und ihre Abnahme</td>
+<td><a href="/mage-game/milestones/roadmap" class="internal alias" data-slug="milestones/roadmap">Roadmap &#x26; Milestones</a></td>
+</tr>
+<tr>
+<td>Simulations-Invarianten</td>
+<td><a href="/mage-game/architecture/simulationsmodell" class="internal alias" data-slug="architecture/simulationsmodell">Simulationsmodell</a></td>
+</tr>
+<tr>
+<td>Standardbelegung der Eingabe</td>
+<td><a href="/mage-game/architecture/eingabegeraete" class="internal alias" data-slug="architecture/eingabegeraete">Eingabegeräte</a> (das README zeigt eine Kopie, wie <a href="/mage-game/specifications/spec-001-prototype" class="internal alias" data-slug="specifications/spec-001-prototype">Spec 001</a> verlangt)</td>
+</tr>
+<tr>
+<td>Gates, <code>target/</code>-Pflege, Preview-Branch der Webseite</td>
+<td><code>AGENTS.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ablage">Ablage<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ablage" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>Inhalt</th>
+<th>Ordner und Datei</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Startseite</td>
+<td><code>index.md</code></td>
+</tr>
+<tr>
+<td>Backlog</td>
+<td><code>backlog.md</code></td>
+</tr>
+<tr>
+<td>Status</td>
+<td><code>status.md</code></td>
+</tr>
+<tr>
+<td>Architektur</td>
+<td><code>architecture/&#x3C;slug>.md</code></td>
+</tr>
+<tr>
+<td>Entscheidungen</td>
+<td><code>decisions/adr-nnnn-&#x3C;slug>.md</code> plus <code>decisions/entscheidungen.md</code></td>
+</tr>
+<tr>
+<td>Spezifikationen</td>
+<td><code>specifications/spec-nnn-&#x3C;slug>.md</code></td>
+</tr>
+<tr>
+<td>Testing</td>
+<td><code>testing/&#x3C;slug>.md</code></td>
+</tr>
+<tr>
+<td>Roadmap, Milestones, Erweiterungspunkte</td>
+<td><code>milestones/&#x3C;slug>.md</code></td>
+</tr>
+<tr>
+<td>Probleme</td>
+<td><code>problems/p-nnn-&#x3C;slug>.md</code> plus <code>problems/problem-log.md</code></td>
+</tr>
+<tr>
+<td>Konventionen und Vorlagen</td>
+<td><code>templates/</code></td>
+</tr>
+<tr>
+<td>Glossar</td>
+<td><code>glossar.md</code></td>
+</tr>
+<tr>
+<td>Gestaltung (Entwürfe, Moodboards)</td>
+<td><code>gestaltung/&#x3C;thema>.md</code>, Bilder in <code>gestaltung/bilder/</code></td>
+</tr>
+<tr>
+<td>Einstiegsanleitungen</td>
+<td><code>einstieg-&#x3C;thema>.md</code></td>
+</tr>
+</tbody>
+</table></div></article><hr><div class="giscus" data-repo="MagierSpieleSchmiede/mage-game" data-repo-id="R_kgDOVuV_fw" data-category="Announcements" data-category-id="DIC_kwDOVuV_f84DLInO" data-lang="de" data-themes="https://magierspieleschmiede.github.io/mage-game/static/giscus/"></div><script type="module" src="/mage-game/static/build/Comments.astro_astro_type_script_index_0_lang.B4eKBU_q.js"></script></main><div class="right sidebar"><div class="graph panel"><details><summary class="panel-title">Graphansicht</summary></details><script>
+    if (localStorage.graph) document.currentScript.previousElementSibling.open = true
+  </script><div class="graph-view"><button type="button" data-action="graph" aria-label="Graph der ganzen Website" title="Graph der ganzen Website"></button></div></div><nav class="toc panel" aria-label="Inhaltsverzeichnis"><details open><summary class="panel-title">Inhaltsverzeichnis</summary></details><ul class="scroll-list"><li><a href="#seitenaufbau">Seitenaufbau</a></li><li><a href="#entscheidungen-und-probleme">Entscheidungen und Probleme</a></li><li><a href="#eine-quelle-pro-tatsache">Eine Quelle pro Tatsache</a></li><li><a href="#ablage">Ablage</a></li></ul></nav><nav class="backlinks panel" aria-labelledby="backlinks"><h2 class="panel-title" id="backlinks">Backlinks</h2><ul class="scroll-list"><li><a href="/mage-game/decisions/entscheidungen">Entscheidungen — alle ADRs mit ihrem Stand</a></li><li><a href="/mage-game/einstieg-gestalten">Gestalten — mit Blender und ArtCraft am Look des Spiels arbeiten</a></li><li><a href="/mage-game/">Mage Game</a></li><li><a href="/mage-game/milestones/roadmap">Roadmap &amp; Milestones — vom Walking Skeleton bis Mobile</a></li></ul></nav></div><footer><p>Erstellt mit <a href="https://github.com/MathStruct/Icosahedrite">icosahedrite</a> © 2026</p><ul><li><a href="https://github.com/MagierSpieleSchmiede/mage-game">GitHub</a></li></ul></footer></div></body></html>
